@@ -16,8 +16,8 @@
 - [x] Dodać zapisywanie dla guesta?
 - [x] WAŻNE - postarać się usunąć warningi przy sbt clean compile (osobny commit proszę)
 - [ ] Dodać filtrowanie książek
-- [ ] Rejestracja
-- [ ] Hashowanie haseł
+- [x] Rejestracja
+- [x] Hashowanie haseł
 
 ### Frontend
 - [x] Dodawanie książki
@@ -35,7 +35,7 @@
   - [ ] logowanie
   - [ ] dodawanie książki (sam ISBN)
   - [ ] tworzenie książki
-- [ ] Rejestracja
+- [x] Rejestracja
 
 ### UI
 - [ ] guziki edytuj i usuń na stronie głównej
