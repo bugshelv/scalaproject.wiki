@@ -1,1 +1,58 @@
-Welcome to the scalaproject wiki!
+## Roadmap
+
+### Scala
+- [x] Wyświetl książki
+  - [x] Wyświetlaj BookEntries
+  - [x] BookEntries wg. usera
+  - [x] "Już masz tą książkę"
+  - [x] "Ta książka nie istnieje"
+- [x] Dodaj książkę
+  - [x] Stwórz książkę jak isbn nie jest w OpenLibrary
+  - [ ] Dodaj książkę bez ISBN
+- [x] Pokaż detale w prawym panelu
+- [x] Na gościu nie widać książek
+- [x] Dodać edytowanie BookEntry
+- [x] Dodać usuwanie BookEntry
+- [x] Dodać zapisywanie dla guesta?
+- [x] WAŻNE - postarać się usunąć warningi przy sbt clean compile (osobny commit proszę)
+- [ ] Dodać filtrowanie książek
+
+### Frontend
+- [x] Dodawanie książki
+- [x] Dodać edytowanie BookEntry w prawym panelu
+- [x] Dodać usuwanie BookEntry
+- [x] Dodać okładki książek
+- [x] Dodać logowanie!!!!!!!
+- [ ] Wyświetlić wszystkie pola z Book Entry i Book w detalach
+  - [x] pagesRead (BookEntry)
+  - [x] cover (Book)
+  - [ ] match case BookStatus -> na stronie ma być "w trakcie", "przeczytana" itp.
+  - [ ] match case liczba stron -> na stronie ma być coś typu '-' lub 'brak informacji' gdy pobrane jest 0
+- [ ] Dodać filtrowanie książek
+- [ ] Form errors (ujednolicić, sprawić żeby się nie powtarzały itp.)
+  - [ ] logowanie
+  - [ ] dodawanie książki (sam ISBN)
+  - [ ] tworzenie książki
+
+### UI
+- [ ] guziki edytuj i usuń na stronie głównej
+- [ ] okładki na stronie głównej (placement, fixed rozmiar)
+- [ ] edytowanie książki na stronie książki
+- [ ] form errors
+
+### API
+- [x] Wybrać API
+- [x] Dodać dodawanie przez API
+- [ ] Dodać wyszukiwanie za pomocą tytułu przez API?
+
+### Backend
+- [x] DB
+- [x] Przerzucić z repositories do DB
+
+### Testowanie
+- [ ] Analiza domeny
+  - [ ] Przegląd modeli oraz routingu
+  - [ ] Zrozumienie workflow: dodanie książki -> zapis w database -> wyśwetlenie w UI
+- [ ] Testy Jednostkowe
+  - [ ] Walidacja modeli domenowych i logiki pomocniczej
+  - [ ] Sprawdzenie reguł: komunikaty, obsługa statusów BookStatus i liczby storn.
