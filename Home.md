@@ -22,6 +22,7 @@
 - [ ] Dodać sortowanie książek
   - [ ] Alfabetycznie - autor
   - [ ] Alfabetycznie - tytuł
+  - [ ] Rok wydania
   - [ ] Progress czytania (książki w trakcie)
   - [ ] Najnowsze/najstarsze dodane
 - [x] Rejestracja
