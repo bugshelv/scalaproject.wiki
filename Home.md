@@ -16,13 +16,13 @@
 - [x] Dodać zapisywanie dla guesta?
 - [x] WAŻNE - postarać się usunąć warningi przy sbt clean compile (osobny commit proszę)
 - [ ] Dodać filtrowanie książek
-  - [ ] Filtrowanie po statusie
+  - [x] Filtrowanie po statusie
   - [ ] Filtrowanie po tytule (keyword search)
   - [ ] Filtrowanie po autorze (keyword search)
 - [ ] Dodać sortowanie książek
-  - [ ] Alfabetycznie - autor
-  - [ ] Alfabetycznie - tytuł
-  - [ ] Rok wydania
+  - [x] Alfabetycznie - autor
+  - [x] Alfabetycznie - tytuł
+  - [x] Rok wydania
   - [ ] Progress czytania (książki w trakcie)
   - [ ] Najnowsze/najstarsze dodane
 - [x] Rejestracja
@@ -39,9 +39,9 @@
   - [x] cover (Book)
   - [ ] match case BookStatus -> na stronie ma być "w trakcie", "przeczytana" itp.
   - [ ] match case liczba stron -> na stronie ma być coś typu '-' lub 'brak informacji' gdy pobrane jest 0
-- [x] Dodać filtrowanie książek
+- [x] Dodać guzik filtrowanie książek
   - [ ] Zrobić żeby po wybraniu filtra przycisk pokazywał po czym filtruje, a nie pokazywał "Filtruj wg. statusu"
-- [ ] Dodać sortowanie książek
+- [x] Dodać guzik sortowanie książek
   - [ ] Zrobić żeby po wybraniu sortowania przycisk pokazywał typ sortowania, a nie pokazywał "Sortuj"
 - [ ] Form errors (ujednolicić, sprawić żeby się nie powtarzały itp.)
   - [ ] logowanie
@@ -63,6 +63,8 @@
 ### Backend
 - [x] DB
 - [x] Przerzucić z repositories do DB
+- [ ] Sprawdzić czy SQL injection safe
+- [ ] Sprawdzić czy user ma dobre permissions
 
 ### Testowanie
 - [ ] Analiza domeny
