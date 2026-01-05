@@ -15,7 +15,7 @@
 - [x] Dodać usuwanie BookEntry
 - [x] Dodać zapisywanie dla guesta?
 - [x] WAŻNE - postarać się usunąć warningi przy sbt clean compile (osobny commit proszę)
-- [ ] Dodać filtrowanie książek
+- [x] Dodać filtrowanie książek
   - [x] Filtrowanie po statusie
   - [x] Filtrowanie po tytule (keyword search)
   - [x] Filtrowanie po autorze (keyword search)
