@@ -38,7 +38,7 @@
   - [x] pagesRead (BookEntry)
   - [x] cover (Book)
   - [ ] match case BookStatus -> na stronie ma być "w trakcie", "przeczytana" itp.
-  - [ ] match case liczba stron -> na stronie ma być coś typu '-' lub 'brak informacji' gdy pobrane jest 0
+  - [x] match case liczba stron -> na stronie ma być coś typu '-' lub 'brak informacji' gdy pobrane jest 0
 - [x] Dodać guzik filtrowanie książek
   - [ ] Zrobić żeby po wybraniu filtra przycisk pokazywał po czym filtruje, a nie pokazywał "Filtruj wg. statusu"
 - [x] Dodać guzik sortowanie książek
