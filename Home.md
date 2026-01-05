@@ -17,8 +17,8 @@
 - [x] WAŻNE - postarać się usunąć warningi przy sbt clean compile (osobny commit proszę)
 - [ ] Dodać filtrowanie książek
   - [x] Filtrowanie po statusie
-  - [ ] Filtrowanie po tytule (keyword search)
-  - [ ] Filtrowanie po autorze (keyword search)
+  - [x] Filtrowanie po tytule (keyword search)
+  - [x] Filtrowanie po autorze (keyword search)
 - [ ] Dodać sortowanie książek
   - [x] Alfabetycznie - autor
   - [x] Alfabetycznie - tytuł
